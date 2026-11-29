@@ -3,4 +3,6 @@
 ---
 
 
-Ada sebuah pendapat yang beredar di kalangan masyarakat yang mengatakan bahwa: "jika Tuhan maha kasih dan mengampuni, mengapa Tuhan menghukum manusia berdosa?"
+Ada sebuah pendapat yang beredar di kalangan masyarakat yang mengatakan bahwa: **"jika Tuhan maha pengasih dan pengampun, mengapa Tuhan tidak mengampuni orang yang berdosa?"**
+
+Kalimat ini terdengar sederhana namun memiliki makna yang dalam, di satu sisi kalimat ini men
